@@ -29,6 +29,14 @@ Una cartella speciale `undertale-examples` dove **Sans** ti spiega:
 - **`02-gaster-blasters.ts`**: Abstract classes e inheritance.
 - **`03-bad-time.ts`**: Async/Await e loops.
 
+### ⚔️ Bonus: RPG Examples
+
+Esempi classici di programmazione giochi nella cartella `rpg-examples`:
+
+- **`01-inventory.ts`**: Generics per gestire armi e pozioni.
+- **`02-combat-system.ts`**: Polimorfismo (Slime vs Drago).
+- **`03-party-system.ts`**: Utility Types per gestire il party perfetto.
+
 ## 🛠️ Come usare questi file?
 
 Hai due modi principali:
