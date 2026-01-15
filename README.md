@@ -21,6 +21,14 @@ In questa cartella troverai vari file numerati. Seguili in ordine, sono fatti ap
 13. **`13-real-world.ts`**: TypeScript in React e Node.js (Level 13-15).
 14. **`14-mastery.ts`**: Testing, Branded Types e Architettura (Level 16-20).
 
+### 💀 Bonus: Undertale Examples
+
+Una cartella speciale `undertale-examples` dove **Sans** ti spiega:
+
+- **`01-sans-stats.ts`**: Readonly properties e interfacce.
+- **`02-gaster-blasters.ts`**: Abstract classes e inheritance.
+- **`03-bad-time.ts`**: Async/Await e loops.
+
 ## 🛠️ Come usare questi file?
 
 Hai due modi principali:
