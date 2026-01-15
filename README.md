@@ -37,6 +37,12 @@ Esempi classici di programmazione giochi nella cartella `rpg-examples`:
 - **`02-combat-system.ts`**: Polimorfismo (Slime vs Drago).
 - **`03-party-system.ts`**: Utility Types per gestire il party perfetto.
 
+### 🔥 Bonus: Dark Souls (Prepare to Die)
+
+Per chi vuole soffrire. Cartella `dark-souls`:
+
+- **`01-prepare-to-die.ts`**: Immutabilità, gestione dello stato e Strict Null Checks. Se sbagli, perdi tutto.
+
 ## 🛠️ Come usare questi file?
 
 Hai due modi principali:
